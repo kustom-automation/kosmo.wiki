@@ -25,6 +25,11 @@ Develop a new open source model called "Kosmo", the  Kustom Open Supervisory Mod
 * Aggregates status from several Kosmo Web Services.
 * Provides remote control of Kosmo Web Services.
 
+## What are our constraints?
+Some things we need to do:
+* Make our code open source and free to use.
+* Use .Net Core to maximize platform compatibility.
+* Implement a RESTFUL API.
 
 
 
